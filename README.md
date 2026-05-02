@@ -10,17 +10,9 @@ A world-class, Awwwards-level interactive automotive web experience — built wi
 
 <!-- Add your deployment URL here -->
 ```
-https://your-demo-url.vercel.app
+https://porsche-911-cinematic-scrollytellin.vercel.app/
 ```
 
----
-
-## 📸 Preview
-
-<!-- Add screenshots or a GIF here -->
-> *Hero → Engineering Reveal → Performance → Interior → Reassembly*
-
----
 
 ## 🎯 Concept
 
@@ -186,32 +178,6 @@ Open [http://localhost:3000](http://localhost:3000) in your browser.
 | `requestAnimationFrame` | Smooth rendering loop |
 | Canvas GPU acceleration | Offloads CPU |
 | Minimal layout shifts | Stable, polished feel |
-
----
-
-## 📁 Project Structure
-
-```
-porsche-911-experience/
-├── app/
-│   ├── layout.tsx
-│   ├── page.tsx
-│   └── globals.css
-├── components/
-│   ├── Navbar.tsx
-│   ├── HeroSection.tsx
-│   ├── CanvasAnimation.tsx
-│   ├── EngineeringSection.tsx
-│   ├── PerformanceSection.tsx
-│   ├── InteriorSection.tsx
-│   └── CTASection.tsx
-├── hooks/
-│   └── useScrollProgress.ts
-├── public/
-│   └── frames/           # 120-frame image sequence
-├── tailwind.config.ts
-└── README.md
-```
 
 ---
 
